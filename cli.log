@@ -1,0 +1,112 @@
+I1219 07:59:37.377921      26 server.go:3790] Starting language server process with pid 10004
+I1219 07:59:37.382596      26 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1219 07:59:37.382596      26 server.go:1606] Setting GOMAXPROCS to 4
+I1219 07:59:37.398277      26 server.go:3866] Language server version: 2.41.2
+I1219 07:59:37.398809      26 server.go:1703] Language server will attempt to listen on host localhost
+I1219 07:59:37.422820      26 server.go:1730] Language server listening on fixed port at 59957 for HTTP
+I1219 07:59:37.488542     110 store_client.go:790] summary store: starting background reconciliation (trigger=startup)
+I1219 07:59:37.493969     110 store_client.go:839] summary store: reconciliation complete, synced 1 records
+W1219 07:59:37.543208      26 defaults.go:685] failed to get cs path: cs path c:\usr\bin\cs invalid
+I1219 07:59:37.543734      26 manager.go:193] Creating trajectory store manager with proto store and SQLite store
+I1219 07:59:38.445957     154 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1219 07:59:38.446485     154 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:38.446485     154 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1219 07:59:38.447076     154 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:38.447076     154 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1219 07:59:38.447076     154 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:38.497297      26 server.go:3153] Serving UI bundle from embedded assets
+I1219 07:59:38.497297     157 auth_status_telemetry.go:59] [auth-status] rpc=has_auth_token has_token=true
+I1219 07:59:38.503995     157 server.go:7223] Auth succeeded, refreshing features and managers
+I1219 07:59:38.504303      26 server.go:6351] Wrote hub discovery file: C:\Users\ASUS\.gemini\antigravity\daemon\hub_59957.json
+I1219 07:59:38.504303      26 server.go:5707] initialized server successfully in 1.124076s
+I1219 07:59:40.026271      72 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xf9df3524f507c314
+I1219 07:59:40.035909     154 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1219 07:59:41.176762      74 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x7db89e702565c027
+I1219 07:59:41.230680     154 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1219 07:59:41.231786     104 code_assist_client.go:1214] UseAICodeMendel routing switch changed: false -> true
+I1219 07:59:41.232310     157 server.go:7274] State refresh took 2727ms
+I1219 07:59:41.232310     104 gzip.go:49] GzipRequestMinBytes changed: 0 -> 1024
+I1219 07:59:41.232833     154 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.233357     154 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1219 07:59:41.233357     154 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1219 07:59:41.233357     154 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.233357     154 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1219 07:59:41.233888     154 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.233888     154 manager.go:95] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is disabled, skipping entirely
+I1219 07:59:41.233888     154 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is disabled, skipping entirely
+I1219 07:59:41.233888     154 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1219 07:59:41.234416     157 server.go:7298] [RemoteControl] Subscription callback triggered.
+I1219 07:59:41.236522     157 server.go:9537] [RemoteControl] RemoteControlEnabled value: false
+I1219 07:59:41.237051     157 server.go:11092] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1219 07:59:41.237051     157 server.go:9640] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1219 07:59:41.237578     157 server.go:7340] Retroactive projects migration enabled: true
+I1219 07:59:41.239146     157 projects_migration.go:571] Projects migration already started or completed, skipping
+I1219 07:59:41.243025     235 reconcile_summaries.go:127] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, pruned 0, cancelled false in 1ms (resident: 0 -> 0)
+I1219 07:59:41.266380     157 profiler.go:261] Continuous pprof profiling is disabled.
+I1219 07:59:41.267425     230 server.go:7298] [RemoteControl] Subscription callback triggered.
+I1219 07:59:41.267425     241 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1219 07:59:41.267950     241 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.267950     241 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1219 07:59:41.267950     230 server.go:9537] [RemoteControl] RemoteControlEnabled value: false
+I1219 07:59:41.267950     230 server.go:11092] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1219 07:59:41.267950     230 server.go:9640] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1219 07:59:41.267950     241 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.268474     241 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1219 07:59:41.268474     241 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.268474     241 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1219 07:59:41.268474     241 manager.go:98] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is enabled
+I1219 07:59:41.268474     241 manager.go:107] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.269003     241 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1219 07:59:41.269003     241 manager.go:98] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] is enabled
+I1219 07:59:41.269003     241 manager.go:107] Migration [MIGRATION_ID_RESET_MAGIC_WORKSPACE_VCS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.269003     241 manager.go:98] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is enabled
+I1219 07:59:41.269003     241 manager.go:107] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.269003     241 manager.go:95] Migration [MIGRATION_ID_SPLIT_ROBOTICS_PLUGIN] is disabled, skipping entirely
+I1219 07:59:41.269003     241 manager.go:98] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] is enabled
+I1219 07:59:41.269533     241 manager.go:107] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1219 07:59:41.269533     241 manager.go:95] Migration [MIGRATION_ID_PERMISSION_GRANTS_V2_GE_CLEANUP] is disabled, skipping entirely
+I1219 07:59:41.333674     207 auth_status_telemetry.go:82] [auth-status] rpc=get_auth_status valid=true
+I1219 08:05:38.688945     365 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x53f0331542edc0fb
+I1219 08:05:40.226741     486 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x2e9b7e873325f138
+I1219 08:11:38.928623     564 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x7c9793b112ef9d67
+I1219 08:11:39.877629     589 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x11d1a1383f9358c5
+I1219 08:17:38.770842     653 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x98334da7a74d53b2
+I1219 08:17:39.846946     732 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xeb3c17919d5c88ef
+I1219 08:23:38.703010     623 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x68a7ef3dd73a7190
+I1219 08:23:39.828473     851 http_helpers.go:844] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8c8b4b94761a30cd
+W1219 08:30:30.575930     896 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": dial tcp: lookup aicode.googleapis.com: no such host); falling back to CCPA
+W1219 08:30:30.641368     971 cache.go:272] Cache(userInfo): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.641368     971 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:30:30.641368     971 cache.go:277] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchUserInfo": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:30:30.641368     897 cache.go:272] Cache(availableModels): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.641368     897 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:30:30.641368     897 cache.go:277] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.641368     104 errorreport.go:271] Failed to poll ListExperiments: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:30:30.641368     947 cache.go:272] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.642634     947 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:30:30.642634     947 cache.go:277] Failed to refresh cache in background: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+I1219 08:30:30.649697     978 server.go:8408] [RemoteControl] Mendel flags or policy changed (remote-control-setting-enabled=true, remote-control-enterprise-enabled=false, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443", enable-desktop-remote-control-federation=true, remote-control-webrtc-mesh=true, enable-remote-control-cache=false, admin_disabled=false, admin_unknown=false, mendel_stale=true, mendel_unknown=true), re-evaluating the connection
+W1219 08:30:30.657066     941 cache.go:272] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.657066     941 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:30:30.658252     939 error_parsing.go:279] Error: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+I1219 08:30:30.658767     978 server.go:9537] [RemoteControl] RemoteControlEnabled value: false
+I1219 08:30:30.658767     978 server.go:11092] [RemoteControl] CLI launched without --remote-control, staying disconnected
+I1219 08:30:30.658767     978 server.go:9640] [RemoteControl] Resolved target URL: "" (enterprise=false)
+I1219 08:30:30.660789     980 auth_status_telemetry.go:82] [auth-status] ms=9 net_error=dns reason=transient rpc=get_auth_status valid=false
+E1219 08:54:00.266717      99 client.go:153] Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host
+E1219 08:54:00.266717     102 g3syslog.go:23] [Post "https://play.googleapis.com/log": dial tcp: lookup play.googleapis.com: no such host]
+W1219 08:54:00.268948    1004 cache.go:272] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.268948    1004 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:54:00.268948    1003 cache.go:272] Cache(availableModels): Singleflight refresh failed: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.268948    1003 errorreport.go:271] failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:54:00.268948    1003 cache.go:277] Failed to refresh cache in background: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:54:00.290534    1002 aicode_fallback.go:117] AICode request for fetch_config failed (failed to make AI Code FetchConfig request: Get "https://aicode.googleapis.com/v1alpha:fetchConfig": dial tcp: lookup aicode.googleapis.com: no such host); falling back to CCPA
+W1219 08:54:00.294431    1013 cache.go:272] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.294431    1013 errorreport.go:271] failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:54:00.294431    1013 cache.go:277] Failed to refresh cache in background: failed to get load code assist response: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.319292     104 errorreport.go:271] Failed to poll ListExperiments: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:listExperiments": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+W1219 08:54:00.440941     960 cache.go:272] Cache(peopleInfo): Singleflight refresh failed: Get "https://www.googleapis.com/oauth2/v2/userinfo": dial tcp: lookup www.googleapis.com: no such host
+E1219 08:54:00.440941     960 errorreport.go:271] Get "https://www.googleapis.com/oauth2/v2/userinfo": dial tcp: lookup www.googleapis.com: no such host
+W1219 08:54:00.453000    1028 cache.go:272] Cache(loadCodeAssistResponse): Singleflight refresh failed: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.465109    1028 errorreport.go:271] Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
+E1219 08:54:00.465109     994 error_parsing.go:279] Error: Post "https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist": dial tcp: lookup daily-cloudcode-pa.googleapis.com: no such host
